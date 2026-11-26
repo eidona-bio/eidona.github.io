@@ -31,56 +31,52 @@
       data-domains="eidona.bio,www.eidona.bio"
     ></script>
     <script src="{{ '/assets/js/topnav.js' | relative_url }}"></script>
-    <script defer src="{{ '/assets/js/platform-link.js' | relative_url }}"></script>
+    <script
+      defer
+      src="{{ '/assets/js/platform-link.js' | relative_url }}"
+    ></script>
   </head>
 
   <body>
     <header class="navbar">
-    <div class="nav-inner">
-      <div class="nav-logo logo">
-        <img src="/assets/eidona_with_grid.png" />
-      </div>
+      <div class="nav-inner">
+        <div class="nav-logo logo">
+          <img src="/assets/eidona_with_grid.png" />
+        </div>
 
-      <button
-        class="nav-toggle"
-        type="button"
-        aria-label="Open menu"
-        aria-expanded="false"
-      >
-        ☰
-      </button>
-
-      <nav class="nav-links">
-        <a href="#approach">Approach</a>
-        <a href="#founders">Founders</a>
-        <a href="#contact">Contact</a>
-        <a
-          class="platform-link"
-          href="https://dev.eidona.bio/"
-          aria-label="Open Eidona platform"
-          title="Open Eidona platform"
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
         >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="20"
-            height="20"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-            focusable="false"
+          ☰
+        </button>
+
+        <nav class="nav-links">
+          <a href="#approach">Approach</a>
+          <a href="#founders">Founders</a>
+          <a href="#contact">Contact</a>
+          <a
+            class="platform-link"
+            href="https://sextant.eidona.bio/"
+            aria-label="Open Sextant by Eidona Bio"
+            title="Open Sextant"
           >
-            <rect x="3.5" y="3.5" width="7" height="7" rx="1.2" />
-            <rect x="13.5" y="3.5" width="7" height="7" rx="1.2" />
-            <rect x="3.5" y="13.5" width="7" height="7" rx="1.2" />
-            <rect x="13.5" y="13.5" width="7" height="7" rx="1.2" />
-          </svg>
-        </a>
-      </nav>
-    </div>
+            <picture>
+              <source
+                media="(max-width: 900px)"
+                srcset="/assets/mark-light-transparent.png"
+              />
+              <img
+                src="/assets/lockup-light-transparent.png"
+                alt="Sextant by Eidona Bio"
+                width="200"
+              />
+            </picture>
+          </a>
+        </nav>
+      </div>
     </header>
 
     <aside
@@ -91,14 +87,18 @@
       hidden
     >
       <div>
-        <strong id="platform-notice-title">Platform temporarily unavailable</strong>
+        <strong id="platform-notice-title"
+          >Platform temporarily unavailable</strong
+        >
         <p>We couldn't reach the Eidona platform. Please try again shortly.</p>
       </div>
       <button
         type="button"
         class="platform-notice-close"
         aria-label="Dismiss platform notice"
-      >×</button>
+      >
+        ×
+      </button>
     </aside>
 
     <main class="container">{{ content }}</main>

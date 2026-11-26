@@ -202,8 +202,14 @@ a:hover {
   margin: 0px;
 }
 
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
 .nav-links a {
-  margin-left: 28px;
+  white-space: nowrap;
   text-decoration: none;
   font-weight: 500;
   color: #334155;
@@ -222,7 +228,7 @@ a:hover {
   color: #334155;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 900px) {
   .nav-inner {
     position: relative;
   }
@@ -520,26 +526,40 @@ a:hover {
 }
 
 
-/* Icon-only entry point for the app. The aria-label and title live in the HTML. */
+/* Sextant logo entry point for the app. */
 .nav-links .platform-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   vertical-align: middle;
-  width: 40px;
-  height: 40px;
-  margin-left: 22px;
+  width: auto;
+  height: auto;
+  padding: 6px 10px;
+  flex-shrink: 0;
+  max-width: 100%;
   border: 1px solid var(--border);
   border-radius: 10px;
-  background: var(--primary-soft);
   color: var(--primary);
   box-sizing: border-box;
   transition: background 0.15s ease, border-color 0.15s ease;
 }
 
+.nav-links .platform-link picture {
+  display: block;
+  max-width: 100%;
+}
+
+.nav-links .platform-link img {
+  display: block;
+  width: 200px;
+  max-width: 100%;
+  height: auto;
+  max-height: 46px;
+  object-fit: contain;
+}
+
 .nav-links .platform-link:hover,
 .nav-links .platform-link:focus-visible {
-  background: #D7F0F3;
   border-color: var(--primary);
   color: #087D8A;
 }
@@ -601,9 +621,15 @@ a:hover {
   cursor: pointer;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 900px) {
   .nav-links .platform-link {
     display: inline-flex;
     margin: 10px 0 2px;
+  }
+
+  .nav-links .platform-link img {
+    width: 50px;
+    height: auto;
+    max-height: none;
   }
 }
