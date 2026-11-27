@@ -633,3 +633,223 @@ a:hover {
     max-height: none;
   }
 }
+
+
+/* Sextant launch announcement — foldable, in-page signup. */
+.launch-banner {
+  margin: 20px 20px 10px;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--primary);
+  border-radius: 12px;
+  background: var(--primary-soft);
+  scroll-margin-top: 100px;
+}
+
+.launch-banner .launch-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 20px;
+  list-style: none;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.launch-banner .launch-summary::-webkit-details-marker {
+  display: none;
+}
+
+.launch-banner .launch-heading {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  min-width: 0;
+}
+
+.launch-banner .launch-title {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text);
+}
+
+.launch-banner .launch-subtitle {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.launch-banner .launch-toggle {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: white;
+  color: #087D8A;
+  font-size: 22px;
+  font-weight: 350;
+  line-height: 1;
+}
+
+.launch-banner .launch-toggle::before {
+  content: "+";
+}
+
+.launch-banner .launch-details[open] .launch-toggle::before {
+  content: "−";
+}
+
+.launch-banner .launch-summary:hover .launch-toggle {
+  border-color: var(--primary);
+}
+
+.launch-banner .launch-content {
+  padding: 0 20px 18px;
+}
+
+.launch-banner .launch-description {
+  max-width: 800px;
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.launch-banner .launch-form-row {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  max-width: 560px;
+}
+
+.launch-banner input[type="email"] {
+  flex: 1 1 240px;
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #B6CBD0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: white;
+  color: var(--text);
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.launch-banner input[type="email"]::placeholder {
+  color: #64748B;
+  opacity: 1;
+}
+
+.launch-banner button[type="submit"],
+.launch-banner .launch-fallback {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  box-sizing: border-box;
+  padding: 10px 18px;
+  border: 1px solid #087D8A;
+  border-radius: 8px;
+  background: #087D8A;
+  color: white;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.launch-banner button[type="submit"]:hover:not(:disabled),
+.launch-banner .launch-fallback:hover {
+  background: #076571;
+  border-color: #076571;
+  color: white;
+}
+
+.launch-banner button[type="submit"]:disabled {
+  opacity: 0.65;
+  cursor: progress;
+}
+
+.launch-banner .launch-consent {
+  max-width: 760px;
+  margin: 9px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.launch-banner .launch-description a,
+.launch-banner .launch-consent a {
+  color: #076571;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.launch-banner #sextant-launch-status {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.launch-banner [hidden] {
+  display: none !important;
+}
+
+.launch-banner :focus-visible {
+  outline: 2px solid #087D8A;
+  outline-offset: 3px;
+}
+
+.launch-banner .launch-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 640px) {
+  .launch-banner {
+    margin: 14px 20px 10px;
+  }
+
+  .launch-banner .launch-summary {
+    padding: 12px 14px;
+  }
+
+  .launch-banner .launch-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+  }
+
+  .launch-banner .launch-content {
+    padding: 0 14px 14px;
+  }
+
+  .launch-banner .launch-form-row {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .launch-banner input[type="email"] {
+    flex: 0 0 auto;
+  }
+
+  .launch-banner button[type="submit"] {
+    width: 100%;
+  }
+}

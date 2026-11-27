@@ -2,3 +2,5 @@ title: Eidona Bio
 description: Structuring Disease Discovery
 markdown: kramdown
 theme: null
+sextant_launch_form_action: https://d2qv5nppdyymhyg5zn3z5k6viu0fhuiu.lambda-url.eu-west-3.on.aws/subscribe
+sextant_launch_privacy_url: /privacy/
